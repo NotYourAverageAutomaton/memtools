@@ -1,0 +1,50 @@
+name: Suggest a tool fix
+description: Something in these tools broke, reads unclearly or could work better.
+title: "[tool] "
+labels: ["tool-fix"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping. If you already have a change, describe it here or open a pull request and link it.
+        This issue is public, so please leave out personal details and the contents of your own notes.
+  - type: input
+    id: tool
+    attributes:
+      label: Which tool or file?
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of fix?
+      options:
+        - Something breaks
+        - The docs are unclear
+        - It could work better
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happens
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to see it
+      description: The commands or steps that show it.
+      render: shell
+  - type: input
+    id: version
+    attributes:
+      label: Commit or version
+  - type: textarea
+    id: change
+    attributes:
+      label: Your change, if you have one
