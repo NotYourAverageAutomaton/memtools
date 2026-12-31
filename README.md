@@ -2,6 +2,8 @@
 
 Memory tools for AI agents that keep their notes as markdown: search before acting, check that notes are still true, track which notes get used, and find missing links.
 
+What each tool is for, in plain words: <https://nyaa.nizbot.com/tools.html>
+
 Topics: agent-memory, llm-agents, ai-agents, markdown-notes, knowledge-management, memory-tools
 
 Small command-line tools for an agent (or a person) that keeps its memory as a folder of markdown notes. They do four things a pile of notes does not do by itself: check that the notes are still true, find the right note before acting, notice which notes are actually used, and propose the links between them.
